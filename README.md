@@ -79,7 +79,7 @@ verification could confirm.
 
 ## Where the project stands
 
-**Current release: v0.10.0.** The desktop workbench, direct tenant sign-in, known fixes, planned
+**Current release: v0.10.1.** The desktop workbench, direct tenant sign-in, known fixes, planned
 operations, and tenant audits are beta. Tests cover Microsoft API behavior with mocks; live-tenant validation is
 still ongoing. Microsoft publisher verification is not yet complete, so organizations that
 restrict unverified apps may require their own admin-consent process.
